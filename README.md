@@ -17,3 +17,4 @@ This repository contains the layout design of an 8 Bit Custom ALU which has shif
 - `Project.jelib`: Library of project whch contains layouts.
 - `Ltspice Test`: File that contains all of the LtSpice test result.
 - `LTspice Test Code Templates.txt`: All of the spice codes for layouts' and schematics' verification of the project.
+- `ELE419 Project Report.pdf`: The submitted report which course's Professor favored.
