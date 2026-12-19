@@ -1,4 +1,5 @@
-<img width="2136" height="3336" alt="a" src="https://github.com/user-attachments/assets/19aff9c2-5abe-41e2-ae0c-77cab8858928" />
+<img width="1689" height="269" alt="a" src="https://github.com/user-attachments/assets/59982c66-82e5-48ac-9b4e-e8831c6f1d0a" />
+
 
 # 8 Bit Full Custom ALU Design VLSI
 **Hacettepe University - ELE419 Integrated Circuit Design Term Project**
